@@ -1,0 +1,7 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+data/
+results/wgs_panel_gene_space_benchmark.xlsx
+results/pathway_panel_background_analysis.xlsx
