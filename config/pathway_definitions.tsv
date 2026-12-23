@@ -1,0 +1,43 @@
+pathway_group	gene
+RAS–MAPK	ABL1
+RAS–MAPK	ALK
+RAS–MAPK	ARAF
+RAS–MAPK	BRAF
+RAS–MAPK	CDC42
+RAS–MAPK	EGFR
+RAS–MAPK	ERBB4
+RAS–MAPK	HRAS
+RAS–MAPK	KIT
+RAS–MAPK	KRAS
+RAS–MAPK	MAP2K1
+RAS–MAPK	MAP2K2
+RAS–MAPK	MAPK1
+RAS–MAPK	MAPK3
+RAS–MAPK	MYC
+RAS–MAPK	NF1
+RAS–MAPK	NRAS
+RAS–MAPK	NTRK1
+RAS–MAPK	PAK1
+RAS–MAPK	RAC1
+RAS–MAPK	RAF1
+RAS–MAPK	RASA1
+RAS–MAPK	RIT1
+RAS–MAPK	SOS1
+RAS–MAPK	TERT
+p53/DNA damage repair/cell cycle	ATM
+p53/DNA damage repair/cell cycle	ATRX
+p53/DNA damage repair/cell cycle	CCND1
+p53/DNA damage repair/cell cycle	CCND2
+p53/DNA damage repair/cell cycle	CCNE1
+p53/DNA damage repair/cell cycle	CDK4
+p53/DNA damage repair/cell cycle	CDK6
+p53/DNA damage repair/cell cycle	CDKN2A
+p53/DNA damage repair/cell cycle	CHEK2
+p53/DNA damage repair/cell cycle	DAXX
+p53/DNA damage repair/cell cycle	E2F1
+p53/DNA damage repair/cell cycle	E2F3
+p53/DNA damage repair/cell cycle	MDM2
+p53/DNA damage repair/cell cycle	MDM4
+p53/DNA damage repair/cell cycle	RB1
+p53/DNA damage repair/cell cycle	RPS6KA3
+p53/DNA damage repair/cell cycle	TP53
