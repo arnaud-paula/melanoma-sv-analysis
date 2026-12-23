@@ -5,3 +5,7 @@ __pycache__/
 data/
 results/wgs_panel_gene_space_benchmark.xlsx
 results/pathway_panel_background_analysis.xlsx
+results/categorical_tests.csv
+results/continuous_tests.csv
+results/core_frequency_*.csv
+results/core_pathway_matrix.csv
